@@ -1,0 +1,6 @@
+{
+  "intervalSeconds": 60,
+  "monitors": [
+    { "id": "local-app", "name": "My local app / 我的本機應用", "url": "http://127.0.0.1:4318/", "timeoutMs": 5000, "expectedStatus": [200, 299] }
+  ]
+}

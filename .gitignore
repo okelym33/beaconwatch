@@ -1,0 +1,8 @@
+node_modules/
+data/
+coverage/
+monitors.json
+.env
+.env.*
+*.log
+*.tgz

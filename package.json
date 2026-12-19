@@ -1,0 +1,10 @@
+{
+  "name": "beaconwatch-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Small HTTP service checks with persistent sample history and bilingual HTML reports.",
+  "scripts": { "start": "node src/cli.js", "demo": "node examples/demo.js", "test": "node --test", "check": "node --check src/monitor.js && node --check src/cli.js && node --check src/report.js" },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
